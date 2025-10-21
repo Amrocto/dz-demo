@@ -1,0 +1,3 @@
+[submodule "dz"]
+	path = dz
+	url = git@github.com:Amrocto/dz-demo.git
